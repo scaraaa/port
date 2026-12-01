@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Putri Fadilla Maulidia | Portfolio</title>
+  <meta name="description" content="Portfolio of Putri Fadilla Maulidia, an Informatics Engineering student in Tasikmalaya, Indonesia, building web solutions.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%235F5D96'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia,serif'%3Es%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement, t = 'light';
+      try {
+        t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      root.setAttribute('data-bs-theme', t);
+      root.classList.add('js', 'is-loading');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-box">
+      <div class="loader-orb">
+        <span class="loader-ring"></span>
+        <svg class="loader-cloud" viewBox="0 0 200 100" aria-hidden="true"><use href="#cloudA"/></svg>
+      </div>
+      <p class="loader-name">putrifolio.</p>
+      <span class="loader-bar" aria-hidden="true"><i></i></span>
+      <span class="visually-hidden">Loading</span>
+    </div>
+  </div>
+
+  <!-- SKY: sun + clouds by day, moon + stars by night -->
+  <div class="sky" id="sky" aria-hidden="true">
+    <svg class="sky-defs" width="0" height="0" focusable="false">
+      <defs>
+        <linearGradient id="cg" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="90"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D3E7FA"/></linearGradient>
+        <g id="cloudA" fill="url(#cg)"><rect x="10" y="60" width="180" height="30" rx="15"/><circle cx="60" cy="62" r="28"/><circle cx="100" cy="45" r="38"/><circle cx="145" cy="60" r="30"/></g>
+        <g id="cloudB" fill="url(#cg)"><rect x="18" y="62" width="164" height="28" rx="14"/><circle cx="40" cy="68" r="22"/><circle cx="80" cy="50" r="30"/><circle cx="124" cy="40" r="32"/><circle cx="160" cy="66" r="24"/></g>
+        <path id="spark" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/>
+        <radialGradient id="sunGlow"><stop offset="0" stop-color="#FFD866" stop-opacity=".6"/><stop offset="1" stop-color="#FFD866" stop-opacity="0"/></radialGradient>
+        <radialGradient id="sunCore" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF3B0"/><stop offset="1" stop-color="#FFB938"/></radialGradient>
+        <radialGradient id="moonGlow"><stop offset="0" stop-color="#C9D2FF" stop-opacity=".38"/><stop offset="1" stop-color="#C9D2FF" stop-opacity="0"/></radialGradient>
+        <mask id="moonCut"><rect width="200" height="200" fill="#fff"/><circle cx="124" cy="86" r="38" fill="#000"/></mask>
+      </defs>
+    </svg>
+
+    <div class="sky-bg sky-day"></div>
+    <div class="sky-bg sky-night"></div>
+
+    <div class="night">
+      <div class="px" style="--fx:4;--fy:3;--fp:20"><i class="stars" data-n="70" data-s="1"></i></div>
+      <div class="px" style="--fx:8;--fy:6;--fp:40"><i class="stars" data-n="38" data-s="2"></i></div>
+      <div class="px" style="--fx:14;--fy:10;--fp:70">
+        <i class="stars" data-n="16" data-s="3"></i>
+        <svg class="sparkle" viewBox="0 0 24 24" style="top:14%;left:12%;--sz:18px;--dl:0s"><use href="#spark" fill="currentColor"/></svg><svg class="sparkle" viewBox="0 0 24 24" style="top:32%;left:38%;--sz:14px;--dl:1.4s"><use href="#spark" fill="currentColor"/></svg><svg class="sparkle" viewBox="0 0 24 24" style="top:10%;left:58%;--sz:20px;--dl:2.6s"><use href="#spark" fill="currentColor"/></svg><svg class="sparkle" viewBox="0 0 24 24" style="top:46%;left:80%;--sz:16px;--dl:0.8s"><use href="#spark" fill="currentColor"/></svg><svg class="sparkle" viewBox="0 0 24 24" style="top:24%;left:90%;--sz:12px;--dl:3.4s"><use href="#spark" fill="currentColor"/></svg>
+        <i class="meteor" style="top:10%;right:18%;--dur:16s;--dl:3s"></i>
+        <i class="meteor" style="top:28%;right:52%;--dur:23s;--dl:11s"></i>
+      </div>
+    </div>
+
+    <div class="px" style="--fx:10;--fy:7;--fp:60">
+      <div class="sun">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="url(#sunGlow)"/></svg>
+        <svg class="sun-rays" viewBox="0 0 200 200" fill="none" stroke="#FFC233" stroke-width="7" stroke-linecap="round"><path d="M158.00 100.00L186.00 100.00"/><path d="M153.69 131.00L167.55 139.00"/><path d="M129.00 150.23L143.00 174.48"/><path d="M100.00 162.00L100.00 178.00"/><path d="M71.00 150.23L57.00 174.48"/><path d="M46.31 131.00L32.45 139.00"/><path d="M42.00 100.00L14.00 100.00"/><path d="M46.31 69.00L32.45 61.00"/><path d="M71.00 49.77L57.00 25.52"/><path d="M100.00 38.00L100.00 22.00"/><path d="M129.00 49.77L143.00 25.52"/><path d="M153.69 69.00L167.55 61.00"/></svg>
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="44" fill="url(#sunCore)"/></svg>
+      </div>
+      <div class="moon">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="url(#moonGlow)"/><circle cx="100" cy="100" r="44" fill="#F7F2D8" mask="url(#moonCut)"/></svg>
+      </div>
+    </div>
+
+    <div class="px far" style="--fx:6;--fy:4;--fp:30">
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:12%;--w:clamp(96px,16vw,272px);--d:240s;--dl:-60s;--x:20vw"><use href="#cloudA"/></svg>
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:32%;--w:clamp(84px,14vw,238px);--d:280s;--dl:-200s;--x:68vw"><use href="#cloudB"/></svg>
+    </div>
+    <div class="px mid" style="--fx:14;--fy:9;--fp:70">
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:22%;--w:clamp(120px,20vw,340px);--d:170s;--dl:-40s;--x:40vw"><use href="#cloudB"/></svg>
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:54%;--w:clamp(108px,18vw,306px);--d:200s;--dl:-130s;--x:78vw"><use href="#cloudA"/></svg>
+    </div>
+    <div class="px near" style="--fx:24;--fy:15;--fp:120">
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:72%;--w:clamp(168px,28vw,476px);--d:130s;--dl:-20s;--x:8vw"><use href="#cloudA"/></svg>
+      <svg class="cloud" viewBox="0 0 200 100" style="--t:44%;--w:clamp(144px,24vw,408px);--d:150s;--dl:-100s;--x:55vw"><use href="#cloudB"/></svg>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="nav-wrap">
+    <div class="container-xxl">
+      <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+        <a class="navbar-brand brand" href="#home" aria-label="putrifolio. - back to top">
+          <img class="brand-avatar" src="/portfolio-playful/images/project-images/profile3.png"
+               data-fallback="https://scaraaa.github.io/portofolio/images/foto.jpeg"
+               width="32" height="32" alt="">
+          <span>putrifolio.</span>
+        </a>
+
+        <div class="nav-actions order-lg-3 d-flex align-items-center gap-2">
+          <span class="loc-pill d-none d-xl-inline-flex"><i class="bi bi-geo-alt" aria-hidden="true"></i> Tasikmalaya, ID</span>
+          <button type="button" class="icon-btn" id="musicToggle" aria-label="Play music" aria-pressed="false">
+            <i class="bi bi-music-note-beamed" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode">
+            <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="icon-btn d-lg-none" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+          <ul class="navbar-nav mx-lg-auto gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Introduction">
+
+      <div class="container-xxl hero-inner">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="hello" data-hero="1"><span class="hello-dot" aria-hidden="true"></span>Hello, I'm Putri</p>
+            <h1 class="hero-name">
+              <span data-hero="2">Putri</span>
+              <span data-hero="3">Fadilla</span>
+              <span data-hero="4">Maulidia<svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></span>
+            </h1>
+            <p class="hero-lead" data-hero="5">
+              Informatics Engineering student who
+              <span class="rotator" aria-hidden="true"><span class="rotator-list"><span>builds</span><span>designs</span><span>learns</span><span>shares</span><span>builds</span></span></span><span class="visually-hidden">builds, designs, learns and shares</span>.
+            </p>
+            <p class="hero-text" data-hero="5">Welcome to my personal portfolio. I'm passionate about learning, building, and creating web solutions for a better future.</p>
+            <div class="d-flex flex-wrap gap-3" data-hero="6">
+              <a href="#portfolio" class="btn btn-ink">Explore My Work <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
+              <a href="#about" class="btn btn-line">About Me</a>
+              <a href="cv-putri-fadilla.pdf" class="btn btn-line" download="CV-Putri-Fadilla-Maulidia.pdf"><i class="bi bi-download me-2" aria-hidden="true"></i>Download CV</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="hero-photo" data-hero="2">
+              <span class="orb" aria-hidden="true"></span>
+              <img src="images/project-images/profile2.jpeg"
+                   data-fallback="https://scaraaa.github.io/portofolio/images/foto.jpeg"
+                   width="500" height="500" fetchpriority="high"
+                   alt="Portrait of Putri Fadilla Maulidia">
+              <span class="sticker" aria-hidden="true"><i class="bi bi-code-slash"></i> web &amp; apps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container-xxl">
+        <div class="section-head" data-reveal>
+          <p class="label">What I do</p>
+          <h2 id="features-title" class="section-title">Where I put my <em>focus</em></h2>
+          <p class="section-lead">Four areas I work in, each tied to a project you can open below.</p>
+        </div>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-6 col-lg-7" data-reveal>
+            <article class="feature">
+              <span class="feature-icon" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+              <h3>Web Development</h3>
+              <p>Websites for real businesses, such as the Putri Ayu Salon and PT SOMIN projects.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-5" data-reveal>
+            <article class="feature">
+              <span class="feature-icon" aria-hidden="true"><i class="bi bi-vector-pen"></i></span>
+              <h3>UI/UX Design</h3>
+              <p>Interfaces and clickable prototypes designed in Figma, like onTrack! and POS Nasi TO Mughni.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-5" data-reveal>
+            <article class="feature">
+              <span class="feature-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <h3>Application Development</h3>
+              <p>Point-of-sale, salon management and debt-tracking apps for small businesses.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-7" data-reveal>
+            <article class="feature">
+              <span class="feature-icon" aria-hidden="true"><i class="bi bi-lightbulb"></i></span>
+              <h3>Creative Problem Solving</h3>
+              <p>Turning everyday needs like orders, bookings and customer credit into simple tools.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container-xxl">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-reveal="left">
+            <figure class="about-photo">
+              <img src="images/profile.jpg"
+                   data-fallback="https://scaraaa.github.io/portofolio/images/foto.jpeg"
+                   width="800" height="640" loading="lazy"
+                   alt="Putri Fadilla Maulidia smiling">
+              <figcaption class="sticker sticker-about">Hi, I'm Putri <i class="bi bi-emoji-smile" aria-hidden="true"></i></figcaption>
+            </figure>
+          </div>
+
+          <div class="col-lg-7" data-reveal="right">
+            <p class="label">About me</p>
+            <h2 id="about-title" class="section-title">Student. Builder. <em>Always learning.</em></h2>
+            <p class="about-text">I am a student of the Informatics Engineering Study Program with a strong interest in web development, data science, and information technology. I enjoy learning, researching, and sharing knowledge.</p>
+
+            <dl class="facts">
+              <div><dt>Name</dt><dd>Putri Fadilla Maulidia</dd></div>
+              <div><dt>Education</dt><dd>S1 Informatics Engineering, Universitas Perjuangan Tasikmalaya</dd></div>
+              <div><dt>Location</dt><dd>Tasikmalaya, Indonesia</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:putrifadila080406@gmail.com">putrifadila080406@gmail.com</a></dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+6283833120409">+62 83833120409</a></dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3 class="skills-title" data-reveal>Skills</h3>
+          <div class="row g-3 g-lg-4">
+            <div class="col-md-4" data-reveal>
+              <div class="skill-box">
+                <h4>Programming &amp; Web Development</h4>
+                <ul class="skill-list">
+                  <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>Python</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-4" data-reveal>
+              <div class="skill-box">
+                <h4>Design &amp; Creative Tools</h4>
+                <ul class="skill-list">
+                  <li>Figma</li><li>Canva</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-4" data-reveal>
+              <div class="skill-box">
+                <h4>Productivity &amp; Supporting Tools</h4>
+                <ul class="skill-list">
+                  <li>Microsoft Office</li><li>AI Tools Utilization</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section" aria-labelledby="portfolio-title">
+      <div class="container-xxl">
+        <div class="section-head" data-reveal>
+          <p class="label">My projects</p>
+          <h2 id="portfolio-title" class="section-title">Things I've <em>made</em></h2>
+          <p class="section-lead">Websites and apps for a beauty salon, a corporate client, a rice-meal business and small shops. Select a card to see details.</p>
+        </div>
+
+        <div class="row g-3 g-lg-4" id="projectGrid">
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="Putri Ayu Salon Website"
+                     data-category="Company profile website"
+                     data-desc="Company profile website for a beauty salon, presenting services, pricing, and contact information."
+                     data-link="https://scaraaa.github.io/salon_putri/">
+              <div class="project-frame">
+                <img src="images/project-images/putri-ayu-salon-website.png"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/Screenshot%202026-11-14%20083534.png"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the Putri Ayu Salon website">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">Company profile website</p>
+                <h3>Putri Ayu Salon Website</h3>
+                <p class="project-desc">Company profile website for a beauty salon, presenting services, pricing, and contact information.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="PT SOMIN Website"
+                     data-category="Website redesign"
+                     data-desc="Redesain of a corporate website for PT SOMIN, showcasing the company profile, services, and contact details."
+                     data-link="https://scaraaa.github.io/redesain-web-PT-Somin/">
+              <div class="project-frame">
+                <img src="images/project-images/pt-somin-website.png"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/image.png"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the PT SOMIN website">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">Website redesign</p>
+                <h3>PT SOMIN Website</h3>
+                <p class="project-desc">Redesain of a corporate website for PT SOMIN, showcasing the company profile, services, and contact details.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="POS Nasi TO Mughni"
+                     data-category="Point-of-sale app"
+                     data-desc="Point-of-sale app for a rice-meal business, handling orders, transactions, and sales reports in one place."
+                     data-note="Owner: isah@owner.com / owner123&#10;Cashier: ahmad@cashier.com / kasir123"
+                     data-link="https://www.figma.com/make/rEu8Yz539LygM9TghNWnaF/Create-Prototype--Copy-?code-node-id=0-9&amp;p=f&amp;fullscreen=1">
+              <div class="project-frame">
+                <img src="images/project-images/pos-nasi-to-mughni.jpeg"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/tomughni.jpeg"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the POS Nasi TO Mughni app">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">Point-of-sale app</p>
+                <h3>POS Nasi TO Mughni</h3>
+                <p class="project-desc">Point-of-sale app for a rice-meal business, handling orders, transactions, and sales reports in one place.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="onTrack!"
+                     data-category="Mobile app"
+                     data-desc="Mobile schedule and to-do list app that helps users plan activities and stay on top of daily tasks."
+                     data-link="https://crowd-doze-80139287.figma.site/">
+              <div class="project-frame">
+                <img src="images/project-images/ontrack.jpeg"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/ontrack.jpeg"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the onTrack! app">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">Mobile app</p>
+                <h3>onTrack!</h3>
+                <p class="project-desc">Mobile schedule and to-do list app that helps users plan activities and stay on top of daily tasks.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="Manajemen Putri Ayu Salon"
+                     data-category="Management app"
+                     data-desc="Salon management app for services, bookings, customers, and daily income records."
+                     data-link="https://putriayusalonprototype.lovable.app">
+              <div class="project-frame">
+                <img src="images/project-images/manajemen-putri-ayu-salon.jpeg"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/putriayusalon.jpeg"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the Manajemen Putri Ayu Salon app">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">Management app</p>
+                <h3>Manajemen Putri Ayu Salon</h3>
+                <p class="project-desc">Salon management app for services, bookings, customers, and daily income records.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4" data-reveal>
+            <article class="project-card"
+                     data-title="WarungKu"
+                     data-category="POS and debt-tracking app"
+                     data-desc="POS and debt-tracking (kasbon) app for small shops, helping owners record sales and monitor customer credit."
+                     data-note="admin / admin123"
+                     data-link="https://scaraaa.github.io/portofolio/link/warungku-app.html">
+              <div class="project-frame">
+                <img src="images/project-images/warungku.jpeg"
+                     data-fallback="https://scaraaa.github.io/portofolio/images/warungku.jpeg"
+                     width="960" height="720" loading="lazy"
+                     alt="Screenshot of the WarungKu app">
+              </div>
+              <div class="project-body">
+                <p class="project-cat">POS and debt-tracking app</p>
+                <h3>WarungKu</h3>
+                <p class="project-desc">POS and debt-tracking (kasbon) app for small shops, helping owners record sales and monitor customer credit.</p>
+                <button type="button" class="project-btn stretched-link" data-bs-toggle="modal" data-bs-target="#projectModal">View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section section-alt" aria-labelledby="testimonials-title">
+      <div class="container-xxl">
+        <div class="row justify-content-center">
+          <div class="col-lg-9 col-xl-8" data-reveal="zoom">
+            <p class="label">Kind words</p>
+            <h2 id="testimonials-title" class="section-title mb-4">What people <em>say</em></h2>
+
+            <div id="testimonialCarousel" class="carousel slide carousel-fade testimonial-card" data-bs-ride="false" data-bs-interval="5500" data-bs-pause="false" data-bs-wrap="true" data-bs-touch="true">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <figure class="testimonial">
+                    <span class="placeholder-tag">1</span>
+                    <blockquote><p>Desain website dan aplikasi yang menarik, interaktif, rapi, responsif, dan sesuai kebutuhan.</p></blockquote>
+                    <figcaption><strong>Titin Wartini</strong><span>Owner of Putri Ayu Salon</span></figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial">
+                    <span class="placeholder-tag">2</span>
+                    <blockquote><p>Hasil pengerjaan yang sangat baik. Desain aplikasi yang sederhana dan mudah digunakan.</p></blockquote>
+                    <figcaption><strong>Elis Rista</strong><span>Owner of WarungKu</span></figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial">
+                    <span class="placeholder-tag">3</span>
+                    <blockquote><p>Tampilan aplikasi yang cantik. Aplikasi sesuai dengan kebutuhan dan sangat membantu operasional kedai T.O. </p></blockquote>
+                    <figcaption><strong>Isah Aisyah</strong><span>Owner of T.O. Mughni</span></figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="carousel-nav">
+                <button type="button" class="icon-btn" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+                </div>
+                <button type="button" class="icon-btn" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next testimonial"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container-xxl">
+        <div class="contact-card" data-reveal="zoom">
+          <p class="label">Say hello</p>
+          <h2 id="contact-title" class="section-title">Got an idea? <em>Let's talk.</em></h2>
+          <p class="section-lead">Open to a chat about web projects, design, or learning together.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="mailto:putrifadila080406@gmail.com" class="btn btn-ink"><i class="bi bi-envelope me-2" aria-hidden="true"></i>Send an email</a>
+            <a href="tel:+6283833120409" class="btn btn-line"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+62 83833120409</a>
+            <a href="cv-putri-fadilla.pdf" class="btn btn-line" download="CV-Putri-Fadilla-Maulidia.pdf"><i class="bi bi-download me-2" aria-hidden="true"></i>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container-xxl">
+      <div class="row g-4 footer-main">
+        <div class="col-md-5">
+          <p class="footer-brand">putrifolio.</p>
+          <p class="footer-desc">Putri Fadilla Maulidia. Build, Learn, and Share Knowledge.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="footer-heading">Navigate</h2>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2 class="footer-heading">Contact</h2>
+          <ul class="footer-links">
+            <li><a href="mailto:putrifadila080406@gmail.com">putrifadila080406@gmail.com</a></li>
+            <li><a href="tel:+6283833120409">+62 83833120409</a></li>
+            <li>Tasikmalaya, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Putri Fadilla Maulidia. All rights reserved.</p>
+        <a href="#home">Back to top <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="project-cat mb-1" id="projectModalCategory"></p>
+            <h2 class="modal-title" id="projectModalTitle"></h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-frame">
+            <img id="projectModalImg" src="" alt="" width="960" height="720">
+          </div>
+          <p class="modal-desc" id="projectModalDesc"></p>
+          <div class="demo-note" id="projectModalNote" hidden>
+            <p class="demo-label">Demo login</p>
+            <p class="demo-text" id="projectModalNoteText"></p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-ink" id="projectModalLink" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
+          <button type="button" class="btn btn-line" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
